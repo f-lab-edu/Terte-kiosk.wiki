@@ -1,1 +1,1 @@
-Welcome to the Terte-kiosk wiki!
+This application is a kiosk system designed for use in Terte cafe. It handles various functionalities such as processing payments, managing the cafe's menu, and overseeing customer orders. The program allows customers to interact with the kiosk to browse the menu, place orders, and complete payments efficiently, helping streamline the cafe's operations and enhance the customer experience.
